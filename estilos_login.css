@@ -1,0 +1,75 @@
+/* Estilos generales para centrar el login en la pantalla */
+body.login-page {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor tipo tarjeta para el formulario */
+.login-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 360px;
+    box-sizing: border-box;
+}
+
+/* Título decorativo dentro de la tarjeta */
+.login-container h2 {
+    margin-top: 0;
+    margin-bottom: 24px;
+    color: #333333;
+    text-align: center;
+    font-size: 24px;
+}
+
+/* Agrupación de los elementos en columna */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Estilo estético para los inputs de texto y password */
+.login-form input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto cuando el usuario da clic en un input */
+.login-form input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.25);
+    outline: none;
+}
+
+/* Botón interactivo */
+.login-form button {
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 8px;
+}
+
+/* Efecto hover cuando pasas el cursor sobre el botón */
+.login-form button:hover {
+    background-color: #0056b3;
+}

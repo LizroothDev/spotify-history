@@ -1,15 +1,6 @@
 <?php
     //Ejecutar la consulta a la SQL
-    $sqlConsulta = $conn->query("SELECT 
-        albumes.albumId, -- Agregamos el ID a la consulta
-        artistas.nombre AS artista,
-        artistas.genero,
-        albumes.titulo AS album,
-        albumes.lanzamiento,
-        albumes.total_canciones
-    FROM albumes
-    INNER JOIN artistas ON albumes.artistaId = artistas.artistaId
-    ORDER BY albumes.lanzamiento DESC;");
+    $sqlConsulta = $conn->query("CALL sp_historial_spotify()");
     
     // Verifica errores 
     if($sqlConsulta === false){
